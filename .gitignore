@@ -1,0 +1,33 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.xdv
+
+# Generated PDFs and application outputs
+*.pdf
+applications/*/build/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# macOS/editor files
+.DS_Store
+*/.DS_Store
+.vscode/
+.idea/
