@@ -144,3 +144,7 @@ This public repo intentionally avoids:
 - generated application PDFs
 
 Use this as a template, then keep your personal version private.
+
+## Licence
+
+[MIT](LICENSE)
